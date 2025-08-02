@@ -1,2 +1,4 @@
 # Home-Security-System-with-Alert-Notifications-on-Telegram
 Home Security System with Alert Notification is an ESP32-based smart security system designed to protect a home or vault using a combination of password authentication, motion detection, and real-time alert notifications. This project combines physical access control with remote monitoring, offering both security and convenience.
+
+The system features a toggleable security mode with a PIR motion sensor and LED. When enabled, any detected motion triggers the LED to blink and sends an instant alert via a Telegram bot. This adds remote monitoring capabilities to the system. Wi-Fi connectivity enables seamless Telegram integration for alert notifications. This project offers a simple yet effective home security solution, blending physical access control with real-time remote alerts.
